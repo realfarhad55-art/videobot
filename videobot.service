@@ -1,0 +1,14 @@
+[Unit]
+Description=WizardScan video-generation bot (videobot)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/videobot
+ExecStart=/opt/videobot/venv/bin/python videobot.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
