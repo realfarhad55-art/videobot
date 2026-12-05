@@ -1,0 +1,391 @@
+{
+ "10": {
+  "avatar": {
+   "size": 102,
+   "x": 269,
+   "y": 496
+  },
+  "fade_in": [
+   3.5,
+   4.0
+  ],
+  "fade_out": [
+   6.5,
+   6.8
+  ],
+  "h": 960,
+  "name_delogo": [
+   1840,
+   540,
+   220,
+   40
+  ],
+  "name_text": {
+   "size": 32,
+   "x": 1900,
+   "y": 548
+  },
+  "rank_delogo": [
+   365,
+   525,
+   260,
+   70
+  ],
+  "rank_text": {
+   "size": 32,
+   "x": 400,
+   "y": 543
+  },
+  "rings": [
+   {
+    "cx": 320,
+    "cy": 547,
+    "draw": "outer",
+    "r_in": 26,
+    "r_out": 58
+   },
+   {
+    "cx": 1790,
+    "cy": 547,
+    "draw": "both",
+    "r_in": 26,
+    "r_out": 40
+   }
+  ],
+  "w": 2560,
+  "name_avatar": {
+   "size": 72,
+   "x": 1754,
+   "y": 511
+  },
+  "rank_logo": {
+   "file": "wizard_logo_red.png",
+   "x": 284,
+   "y": 511,
+   "size": 72
+  },
+  "rank_logo_replaces_avatar": true
+ },
+ "15": {
+  "avatar": {
+   "size": 64,
+   "x": 136,
+   "y": 203
+  },
+  "fade_in": [
+   2.3,
+   3.0
+  ],
+  "fade_out": [
+   5.2,
+   5.8
+  ],
+  "h": 588,
+  "name_delogo": [
+   185,
+   344,
+   170,
+   40
+  ],
+  "name_text": {
+   "size": 20,
+   "x": 200,
+   "y": 354
+  },
+  "rank_delogo": [
+   180,
+   212,
+   194,
+   50
+  ],
+  "rank_text": {
+   "size": 20,
+   "x": 200,
+   "y": 225
+  },
+  "rings": [
+   {
+    "cx": 168,
+    "cy": 235,
+    "draw": "outer",
+    "r_in": 15,
+    "r_out": 42
+   },
+   {
+    "cx": 167,
+    "cy": 364,
+    "draw": "both",
+    "r_in": 15,
+    "r_out": 24
+   }
+  ],
+  "w": 1536,
+  "name_avatar": {
+   "size": 44,
+   "x": 145,
+   "y": 342
+  },
+  "rank_logo": {
+   "file": "wizard_logo_red.png",
+   "x": 146,
+   "y": 213,
+   "size": 44
+  },
+  "rank_logo_replaces_avatar": true
+ },
+ "2": {
+  "avatar": {
+   "size": 128,
+   "x": 1603,
+   "y": 129
+  },
+  "h": 960,
+  "name_delogo": [
+   1740,
+   150,
+   450,
+   85
+  ],
+  "name_text": {
+   "size": 36,
+   "x": 1750,
+   "y": 183
+  },
+  "rank_delogo": [
+   390,
+   135,
+   365,
+   112
+  ],
+  "rank_lines": [
+   {
+    "size": 40,
+    "text": "WARRIOR",
+    "x": 400,
+    "y": 166
+   },
+   {
+    "size": 40,
+    "text": "RANK #{}",
+    "x": 400,
+    "y": 200
+   }
+  ],
+  "rings": [
+   {
+    "cx": 1667,
+    "cy": 193,
+    "draw": "outer",
+    "r_in": 33,
+    "r_out": 68
+   }
+  ],
+  "static": true,
+  "w": 2560,
+  "avatar_delogo": [
+   1595,
+   120,
+   145,
+   145
+  ],
+  "rank_logo": {
+   "file": "wizard_logo_red.png",
+   "x": 285,
+   "y": 145,
+   "size": 105
+  },
+  "rank_emblem_delogo": [
+   315,
+   140,
+   115,
+   115
+  ]
+ },
+ "5": {
+  "avatar": {
+   "size": 128,
+   "x": 1603,
+   "y": 129
+  },
+  "h": 960,
+  "name_delogo": [
+   1740,
+   150,
+   450,
+   85
+  ],
+  "name_text": {
+   "size": 36,
+   "x": 1750,
+   "y": 183
+  },
+  "rank_delogo": [
+   390,
+   135,
+   365,
+   112
+  ],
+  "rank_lines": [
+   {
+    "size": 40,
+    "text": "WARRIOR",
+    "x": 400,
+    "y": 166
+   },
+   {
+    "size": 40,
+    "text": "RANK #{}",
+    "x": 400,
+    "y": 200
+   }
+  ],
+  "rings": [
+   {
+    "cx": 1667,
+    "cy": 193,
+    "draw": "outer",
+    "r_in": 33,
+    "r_out": 68
+   }
+  ],
+  "static": true,
+  "w": 2560,
+  "avatar_delogo": [
+   1595,
+   120,
+   145,
+   145
+  ],
+  "rank_logo": {
+   "file": "wizard_logo_red.png",
+   "x": 285,
+   "y": 145,
+   "size": 105
+  },
+  "rank_emblem_delogo": [
+   315,
+   140,
+   115,
+   115
+  ]
+ },
+ "8": {
+  "avatar": {
+   "size": 128,
+   "x": 1603,
+   "y": 129
+  },
+  "h": 960,
+  "name_delogo": [
+   1740,
+   150,
+   450,
+   85
+  ],
+  "name_text": {
+   "size": 36,
+   "x": 1750,
+   "y": 183
+  },
+  "rank_delogo": [
+   390,
+   135,
+   365,
+   112
+  ],
+  "rank_lines": [
+   {
+    "size": 40,
+    "text": "WARRIOR",
+    "x": 400,
+    "y": 166
+   },
+   {
+    "size": 40,
+    "text": "RANK #{}",
+    "x": 400,
+    "y": 200
+   }
+  ],
+  "rings": [
+   {
+    "cx": 1667,
+    "cy": 193,
+    "draw": "outer",
+    "r_in": 33,
+    "r_out": 68
+   }
+  ],
+  "static": true,
+  "w": 2560,
+  "avatar_delogo": [
+   1595,
+   120,
+   145,
+   145
+  ],
+  "rank_logo": {
+   "file": "wizard_logo_red.png",
+   "x": 285,
+   "y": 145,
+   "size": 105
+  },
+  "rank_emblem_delogo": [
+   315,
+   140,
+   115,
+   115
+  ]
+ },
+ "25": {
+  "avatar": {
+   "size": 54,
+   "x": 114,
+   "y": 31
+  },
+  "fade_in": [
+   2.3,
+   3.0
+  ],
+  "fade_out": [
+   4.5,
+   5.0
+  ],
+  "h": 588,
+  "name_avatar": {
+   "size": 44,
+   "x": 1107,
+   "y": 36
+  },
+  "name_delogo": [
+   1162,
+   36,
+   135,
+   30
+  ],
+  "name_text": {
+   "size": 22,
+   "x": 1165,
+   "y": 44
+  },
+  "rank_delogo": [
+   638,
+   36,
+   230,
+   30
+  ],
+  "rank_logo": {
+   "file": "wizard_logo_red.png",
+   "x": 114,
+   "y": 31,
+   "size": 54
+  },
+  "rank_logo_replaces_avatar": true,
+  "rank_text": {
+   "size": 22,
+   "x": 640,
+   "y": 44
+  },
+  "w": 1536
+ }
+}
